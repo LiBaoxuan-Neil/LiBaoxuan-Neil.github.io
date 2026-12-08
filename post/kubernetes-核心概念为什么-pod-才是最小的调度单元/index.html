@@ -231,17 +231,22 @@ Pod 把"必须在一起的一组进程"打包成一个不可分割的调度原�
 它随时可能被重建，IP 会变，节点会换。任何需要在 Pod 之间保持稳定寻址的东西，都应该交给 Service、Ingress 或者服务网格，而不是把 IP 写进配置。</p></li></ol><p>理解了 Pod 为什么存在，你写的每一份 YAML 都会变得更合理——因为你知道每个字段最终是在跟调度器、kubelet 还是内核对话。</p><hr><ul class=pager><li class=previous><a href=/post/%E6%B7%B1%E5%85%A5openai-chat-completions%E4%BB%8Echatcompletioncreateparams%E5%88%B0sse%E6%B5%81%E5%BC%8F%E5%93%8D%E5%BA%94/ data-toggle=tooltip data-placement=top title="深入 OpenAI Chat Completions：从 ChatCompletionCreateParams 到 SSE 流式响应">&larr;
 Previous Post</a></li></ul></div><div class="col-lg-8 col-lg-offset-2
 col-md-10 col-md-offset-1
-sidebar-container"><section><hr class="hidden-sm hidden-xs"><h5><a href=/tags/>FEATURED TAGS</a></h5><div class=tags><a href=/tags/ai-services title="ai services">ai services
+sidebar-container"><section><hr class="hidden-sm hidden-xs"><h5><a href=/tags/>FEATURED TAGS</a></h5><div class=tags><a href=/tags/agent title=agent>agent
+</a><a href=/tags/ai-services title="ai services">ai services
 </a><a href=/tags/api title=api>api
 </a><a href=/tags/chat-completions title="chat completions">chat completions
 </a><a href=/tags/java-ai title="java ai">java ai
+</a><a href=/tags/json-rpc title=json-rpc>json-rpc
 </a><a href=/tags/jvm title=jvm>jvm
 </a><a href=/tags/kubernetes title=kubernetes>kubernetes
 </a><a href=/tags/langchain4j title=langchain4j>langchain4j
+</a><a href=/tags/mcp title=mcp>mcp
 </a><a href=/tags/openai title=openai>openai
 </a><a href=/tags/pod title=pod>pod
 </a><a href=/tags/sse title=sse>sse
+</a><a href=/tags/%E4%B8%8A%E4%B8%8B%E6%96%87%E5%B7%A5%E7%A8%8B title=上下文工程>上下文工程
 </a><a href=/tags/%E4%BA%91%E5%8E%9F%E7%94%9F title=云原生>云原生
+</a><a href=/tags/%E5%8D%8F%E8%AE%AE%E8%AE%BE%E8%AE%A1 title=协议设计>协议设计
 </a><a href=/tags/%E6%B5%81%E5%BC%8F%E5%93%8D%E5%BA%94 title=流式响应>流式响应
 </a><a href=/tags/%E8%B0%83%E5%BA%A6 title=调度>调度</a></div></section></div></div></div></article><button type=button class=fl-toc-btn data-fl-toc-open aria-label=打开目录 aria-expanded=false aria-controls=fl-toc>
 <svg class="fl-toc-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M9.5 6.5h10M9.5 12h10m-10 5.5h10"/><circle cx="4.8" cy="6.5" r="1.15" fill="currentColor" stroke="none"/><circle cx="4.8" cy="12" r="1.15" fill="currentColor" stroke="none"/><circle cx="4.8" cy="17.5" r="1.15" fill="currentColor" stroke="none"/></svg></button><div class=fl-toc id=fl-toc data-fl-toc hidden><div class=fl-toc-scrim data-fl-toc-close></div><aside class=fl-toc-panel role=dialog aria-modal=true aria-labelledby=fl-toc-title><div class=fl-toc-head><span class=fl-toc-title id=fl-toc-title>CATALOG</span>

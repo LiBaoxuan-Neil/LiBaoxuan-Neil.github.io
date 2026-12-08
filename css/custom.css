@@ -2192,3 +2192,192 @@ html.fl-search-open body { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
   .fl-404-code { animation: none; }
 }
+
+/* ============================================================
+   文章内交互图（sequence diagram 式自绘 SVG）
+   配色：结构色读站点主题变量，强调色走 --mc-* 局部变量（默认接站点强调青）
+   ============================================================ */
+.fl-mcd {
+  margin: 2em 0;
+  --mc-line: #a7bfc3;
+  --mc-accent: var(--fl-accent);
+  --mc-accent-soft: var(--fl-accent-soft);
+  --mc-mono: var(--fl-font-mono);
+}
+
+[data-theme="dark"] .fl-mcd {
+  --mc-line: #46585f;
+}
+
+.fl-mcd-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 6px 2px;
+}
+
+.fl-mcd-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-width: 460px;
+}
+
+.fl-mcd figcaption {
+  margin-top: 0.6em;
+}
+
+/* 泳道 */
+.mcd-lane text {
+  font-family: var(--mc-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  fill: var(--fl-text);
+}
+
+.mcd-lane-sub {
+  font-size: 12px;
+  fill: var(--fl-muted);
+}
+
+.mcd-life {
+  stroke: var(--mc-line);
+  stroke-width: 1;
+  stroke-dasharray: 4 4;
+}
+
+.mcd-life-anno {
+  stroke-dasharray: 2 6;
+  opacity: 0.6;
+}
+
+/* 消息 */
+.mcd-step {
+  font-family: var(--mc-mono);
+  font-size: 13px;
+  font-weight: 700;
+  fill: var(--mc-accent);
+}
+
+.mcd-msg {
+  font-family: var(--mc-mono);
+  font-size: 13px;
+  font-weight: 600;
+  fill: var(--fl-text);
+}
+
+.mcd-kind {
+  font-size: 11px;
+  fill: var(--fl-muted);
+  letter-spacing: 0.04em;
+}
+
+.mcd-code {
+  font-family: var(--mc-mono);
+  font-size: 11.5px;
+  fill: var(--fl-muted);
+}
+
+.mcd-label {
+  font-size: 12px;
+  fill: var(--fl-muted);
+}
+
+.mcd-arrow {
+  stroke: var(--mc-accent);
+  stroke-width: 1.6;
+}
+
+.mcd-arrow.mcd-dash {
+  stroke-dasharray: 6 4;
+}
+
+.mcd-arrow.mcd-dot {
+  stroke-dasharray: 2 3.5;
+}
+
+.mcd-head {
+  fill: var(--mc-accent);
+}
+
+/* 之后的正常请求：淡化 */
+.mcd-fade,
+.mcd-fade-text,
+.mcd-label.mcd-fade {
+  opacity: 0.55;
+}
+
+.mcd-fade-line {
+  stroke: var(--mc-line);
+  opacity: 0.75;
+}
+
+.mcd-fade-fill {
+  fill: var(--mc-line);
+  opacity: 0.75;
+}
+
+/* 右侧标注 */
+.mcd-anno-head {
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  font-weight: 600;
+  fill: var(--fl-muted);
+  text-transform: uppercase;
+}
+
+.mcd-anno {
+  font-size: 12px;
+  fill: var(--fl-text-secondary, var(--fl-muted));
+}
+
+/* 底部强调带：用系列紫，和文章封面对应，避免与青绿色强调系撞色 */
+.mcd-band {
+  fill: var(--mcd-band-soft);
+}
+
+[data-theme="dark"] .mcd-band {
+  fill: var(--mcd-band-soft-dark);
+}
+
+.mcd-band-bar {
+  fill: var(--mcd-band);
+}
+
+[data-theme="dark"] .mcd-band-bar {
+  fill: var(--mcd-band-dark);
+}
+
+.mcd-band-eyebrow {
+  font-family: var(--mc-mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  fill: var(--mcd-band);
+}
+
+[data-theme="dark"] .mcd-band-eyebrow {
+  fill: var(--mcd-band-dark);
+}
+
+.mcd-band-title {
+  font-size: 13px;
+  font-weight: 600;
+  fill: var(--fl-text);
+}
+
+.mcd-band-sub {
+  font-size: 12px;
+  fill: var(--fl-text-secondary, var(--fl-muted));
+}
+
+.mcd-legend {
+  font-size: 11.5px;
+  fill: var(--fl-muted);
+}
+
+@media (max-width: 767px) {
+  .fl-mcd-svg {
+    min-width: 520px;
+  }
+}
