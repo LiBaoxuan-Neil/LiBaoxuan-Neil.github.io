@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" width="1200" height="780">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 1.5L10 5L0 8.5z" fill="#161614"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 1.5L10 5L0 8.5z" fill="#a11f28"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="780" fill="#f4f4f1"/>
+  <g stroke="#e2e1da" stroke-width="1">
+    <path d="M80 160H1120M80 300H1120M80 440H1120M80 580H1120"/>
+  </g>
+  <text x="80" y="86" font-family="Georgia,'Songti SC',SimSun,serif" font-size="20" letter-spacing="3" fill="#5b5b55">FIG. 01 — RECONCILIATION LOOP</text>
+  <text x="80" y="128" font-family="Georgia,'Songti SC','STSong',SimSun,serif" font-size="34" fill="#161614">期望状态、观察状态与不断收敛的控制回路</text>
+
+  <!-- Desired state box -->
+  <rect x="80" y="235" width="250" height="170" fill="#fbfbfa" stroke="#161614" stroke-width="1.5"/>
+  <text x="106" y="276" font-family="Georgia,serif" font-size="15" fill="#5b5b55">01 / DESIRED</text>
+  <text x="106" y="322" font-family="'Songti SC',SimSun,serif" font-size="28" fill="#161614">期望状态</text>
+  <text x="106" y="364" font-family="ui-monospace,Consolas,monospace" font-size="18" fill="#5b5b55">spec.replicas: 6</text>
+
+  <!-- Controller box -->
+  <rect x="470" y="235" width="260" height="170" fill="#161614" stroke="#161614" stroke-width="1.5"/>
+  <text x="496" y="276" font-family="Georgia,serif" font-size="15" fill="#c7c7c0">02 / CONTROLLER</text>
+  <text x="496" y="322" font-family="'Songti SC',SimSun,serif" font-size="28" fill="#eeeeea">调谐循环</text>
+  <text x="496" y="364" font-family="ui-monospace,Consolas,monospace" font-size="18" fill="#c7c7c0">observe → diff → act</text>
+
+  <!-- Actual state box -->
+  <rect x="870" y="235" width="250" height="170" fill="#fbfbfa" stroke="#161614" stroke-width="1.5"/>
+  <text x="896" y="276" font-family="Georgia,serif" font-size="15" fill="#5b5b55">03 / ACTUAL</text>
+  <text x="896" y="322" font-family="'Songti SC',SimSun,serif" font-size="28" fill="#161614">实际状态</text>
+  <text x="896" y="364" font-family="ui-monospace,Consolas,monospace" font-size="18" fill="#5b5b55">ready: 5 / 6</text>
+
+  <!-- Arrows top -->
+  <line x1="330" y1="290" x2="464" y2="290" stroke="#161614" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="730" y1="290" x2="864" y2="290" stroke="#161614" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="397" y="274" text-anchor="middle" font-family="'Songti SC',SimSun,serif" font-size="17" fill="#5b5b55">驱动变更</text>
+  <text x="797" y="274" text-anchor="middle" font-family="'Songti SC',SimSun,serif" font-size="17" fill="#5b5b55">下发执行</text>
+
+  <!-- Feedback loop bottom -->
+  <path d="M995 405V515H600V411" fill="none" stroke="#161614" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="795" y="496" text-anchor="middle" font-family="'Songti SC',SimSun,serif" font-size="18" fill="#161614">持续观测：informer 事件、状态回写、重试队列</text>
+
+  <!-- Human boundary -->
+  <line x1="80" y1="630" x2="1120" y2="630" stroke="#a11f28" stroke-width="2" stroke-dasharray="8 6"/>
+  <rect x="80" y="657" width="14" height="14" fill="#a11f28"/>
+  <text x="108" y="671" font-family="'Songti SC',SimSun,serif" font-size="22" fill="#161614">人的边界：写进声明的是意图，不是步骤；控制器负责收敛，人负责定义「什么算收敛」。</text>
+  <text x="1120" y="86" text-anchor="end" font-family="Georgia,serif" font-size="16" fill="#a11f28">edge-triggered · level-driven</text>
+</svg>

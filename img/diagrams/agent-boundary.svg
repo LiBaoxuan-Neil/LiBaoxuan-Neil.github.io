@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" width="1200" height="780">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 1.5L10 5L0 8.5z" fill="#161614"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="780" fill="#f4f4f1"/>
+  <text x="80" y="86" font-family="Georgia,'Songti SC',SimSun,serif" font-size="20" letter-spacing="3" fill="#5b5b55">FIG. 02 — AGENT HARNESS &amp; AUTHORITY</text>
+  <text x="80" y="128" font-family="Georgia,'Songti SC','STSong',SimSun,serif" font-size="34" fill="#161614">能力向外扩展，权限向内收敛</text>
+
+  <!-- Trust boundary dashed box -->
+  <rect x="290" y="175" width="830" height="500" fill="none" stroke="#a11f28" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="310" y="168" font-family="ui-monospace,Consolas,monospace" font-size="16" fill="#a11f28">TRUST BOUNDARY · 沙箱与凭据边界</text>
+
+  <!-- Left stack: four layers -->
+  <g>
+    <rect x="80" y="200" width="230" height="96" fill="#161614"/>
+    <text x="104" y="238" font-family="Georgia,serif" font-size="14" fill="#c7c7c0">LAYER 01</text>
+    <text x="104" y="274" font-family="'Songti SC',SimSun,serif" font-size="25" fill="#eeeeea">上下文 Context</text>
+
+    <rect x="80" y="316" width="230" height="96" fill="#fbfbfa" stroke="#161614" stroke-width="1.4"/>
+    <text x="104" y="354" font-family="Georgia,serif" font-size="14" fill="#5b5b55">LAYER 02</text>
+    <text x="104" y="390" font-family="'Songti SC',SimSun,serif" font-size="25" fill="#161614">接口 Interface</text>
+
+    <rect x="80" y="432" width="230" height="96" fill="#fbfbfa" stroke="#161614" stroke-width="1.4"/>
+    <text x="104" y="470" font-family="Georgia,serif" font-size="14" fill="#5b5b55">LAYER 03</text>
+    <text x="104" y="506" font-family="'Songti SC',SimSun,serif" font-size="25" fill="#161614">执行 Execution</text>
+
+    <rect x="80" y="548" width="230" height="96" fill="#fbfbfa" stroke="#161614" stroke-width="1.4"/>
+    <text x="104" y="586" font-family="Georgia,serif" font-size="14" fill="#5b5b55">LAYER 04</text>
+    <text x="104" y="622" font-family="'Songti SC',SimSun,serif" font-size="25" fill="#161614">反馈 Feedback</text>
+  </g>
+
+  <!-- Center loop -->
+  <rect x="380" y="245" width="310" height="250" fill="#e8e8e3" stroke="#161614" stroke-width="1.2"/>
+  <text x="410" y="290" font-family="Georgia,serif" font-size="15" fill="#5b5b55">MODEL LOOP</text>
+  <text x="410" y="338" font-family="'Songti SC',SimSun,serif" font-size="30" fill="#161614">模型推理 ↔ 工具调用</text>
+  <text x="410" y="384" font-family="Georgia,'Songti SC',SimSun,serif" font-size="19" fill="#3b3b37">提议动作 → 执行环境校验</text>
+  <text x="410" y="420" font-family="Georgia,'Songti SC',SimSun,serif" font-size="19" fill="#3b3b37">结果截断后回流上下文</text>
+  <text x="410" y="464" font-family="ui-monospace,Consolas,monospace" font-size="16" fill="#a11f28">proposal ≠ authority</text>
+
+  <!-- Human gate -->
+  <line x1="310" y1="370" x2="374" y2="370" stroke="#161614" stroke-width="1.4" marker-end="url(#arrow)"/>
+  <line x1="690" y1="370" x2="756" y2="370" stroke="#161614" stroke-width="1.4" marker-end="url(#arrow)"/>
+
+  <rect x="762" y="280" width="170" height="180" fill="#a11f28"/>
+  <text x="847" y="325" text-anchor="middle" font-family="Georgia,serif" font-size="14" letter-spacing="1" fill="#f4f4f1">DECISION GATE</text>
+  <text x="847" y="376" text-anchor="middle" font-family="'Songti SC',SimSun,serif" font-size="28" fill="#ffffff">决策门</text>
+  <text x="847" y="416" text-anchor="middle" font-family="'Songti SC',SimSun,serif" font-size="17" fill="#f4f4f1">不可逆操作前停一下</text>
+
+  <!-- External tools -->
+  <rect x="982" y="245" width="108" height="250" fill="#fbfbfa" stroke="#161614" stroke-width="1.4"/>
+  <text x="1036" y="305" text-anchor="middle" font-family="'Songti SC',SimSun,serif" font-size="22" fill="#161614">外部</text>
+  <text x="1036" y="342" text-anchor="middle" font-family="'Songti SC',SimSun,serif" font-size="22" fill="#161614">工具</text>
+  <text x="1036" y="390" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="14" fill="#5b5b55">MCP</text>
+  <line x1="932" y1="370" x2="976" y2="370" stroke="#161614" stroke-width="1.4" marker-end="url(#arrow)"/>
+
+  <text x="80" y="726" font-family="'Songti SC',SimSun,serif" font-size="20" fill="#5b5b55">原则：模型决定「想做什么」，harness 与策略层决定「允许做什么」，人决定「值不值得做」。</text>
+</svg>
